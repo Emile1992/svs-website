@@ -65,6 +65,17 @@ img{max-width:100%;height:auto;display:block}
 .briefkopf .lok{width:190px;margin-bottom:-1px}
 .briefkopf .linie{border-bottom:2px solid var(--tinte)}
 
+/* HIER BEARBEITEN: Weihnachtswagen 2026
+   Hängt auf allen Seiten einen Wagen mit Weihnachtsbaum an die Lok im Briefkopf.
+   Nach Dreikönig alles von hier bis "ENDE BEARBEITEN" löschen, dazu
+   bilder/weihnachtswagen.svg. Reiner Schmuck, deshalb Hintergrundbild und kein <img>. */
+.briefkopf .innen::before{
+  content:"";flex:0 1 110px;min-width:0;aspect-ratio:330/348;margin-bottom:-1px;
+  background:url("bilder/weihnachtswagen.svg") center bottom/contain no-repeat;
+}
+.briefkopf .lok{min-width:0}
+/* ENDE BEARBEITEN: Weihnachtswagen 2026 */
+
 .kopfzeile{
   display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;
   gap:14px 40px;padding-top:22px;
