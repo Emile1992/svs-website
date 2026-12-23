@@ -283,7 +283,7 @@ h3{font-size:20px;line-height:1.3}
 .tafel .datum .jahr{display:block;font-size:16px;font-weight:400;color:var(--dampfgrau);margin-top:3px}
 .tafel .titel{font-size:19px;font-weight:600;color:var(--nacht)}
 .tafel .naeheres{color:var(--dampfgrau);font-size:17px;margin-top:6px;max-width:62ch}
-.tafel .naeheres .ort{color:var(--tinte)}
+.tafel .naeheres .ort{display:block;color:var(--tinte)}
 .tafel .verweis{text-align:right;font-size:17px}
 .tafel .verweis a{text-decoration:none;border-bottom:2px solid var(--linie);padding-bottom:2px}
 .tafel .verweis a:hover{border-bottom-color:var(--emaille)}
@@ -413,10 +413,6 @@ figure.bild.breit figcaption{max-width:74ch}
 .fahrkarte::before{
   content:"";position:absolute;left:38px;top:20px;bottom:20px;width:3px;
   background:radial-gradient(circle,var(--linie) 0 1.6px,transparent 2px) center top/3px 10px repeat-y;
-}
-.fahrkarte .aufdruck{
-  font-family:var(--tafel);font-size:16px;letter-spacing:.1em;text-transform:uppercase;
-  color:var(--dampfgrau);margin-bottom:16px;
 }
 .fahrkarte p{max-width:56ch}
 

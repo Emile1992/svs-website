@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Dampflokomotive">
+  <title>SVS</title>
+  <rect width="64" height="64" rx="12" fill="#1d4e79"/>
+  <rect x="4" y="4" width="56" height="56" rx="8.5" fill="#fff"/>
+  <path fill="#132f47" fill-rule="evenodd" d="M8 20v-2q0-2 2-2h16q2 0 2 2v2h-2v6h5v-1q0-3 3-3t3 3v1h7V12h-2V8h12v4h-2v14q4 1 4 5v7h2v4H6v-4h4V20zm6 4v8h8v-8z"/>
+  <g fill="#b0362c" stroke="#fff" stroke-width="2"><circle cx="17" cy="45" r="7"/><circle cx="32" cy="45" r="7"/><circle cx="47" cy="45" r="7"/></g>
+  <path fill="#132f47" d="M8 52h48v4H8z"/>
+</svg>
